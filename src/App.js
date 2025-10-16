@@ -1,6 +1,7 @@
 import { useCallback } from 'react';
 import './App.css';
-import { CartProvider, useCart } from './context/CartContext';
+import { CartProvider } from './context/CartContext';
+import { useCart } from './hooks/useCart';
 import { ProductCard } from './components/ProductCard';
 import { Notification } from './components/Notification';
 
